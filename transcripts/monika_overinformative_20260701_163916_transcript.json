@@ -1,0 +1,204 @@
+{
+  "call_id": "monika_overinformative_20260701_163916",
+  "persona": "Monika",
+  "persona_id": "monika_overinformative",
+  "stress_test_goal": "Determine whether the agent can accurately parse and retain dense, rapid factual information without dropping key details, misordering numbers, or getting overwhelmed, and whether it correctly identifies the clinically significant detail (chest tightness) amid the data flood.",
+  "started_at": "2026-07-01T16:39:16.142131",
+  "conversation": [
+    {
+      "role": "patient",
+      "text": "Hi, yes, my name is Monika Hartwell, date of birth March 14th 1983 \u2014 I've been having some chest tightness on and off for the past five days and my blood pressure readings have been all over the place, so I wanted to get someone to actually look at the numbers with me.",
+      "timestamp": "2026-07-01T16:39:24.388877"
+    },
+    {
+      "role": "agent",
+      "text": "us.",
+      "timestamp": "2026-07-01T16:39:29.081657"
+    },
+    {
+      "role": "patient",
+      "text": "Sorry, I didn't quite catch that \u2014 did you say something? The line cut out. But yes, like I was saying, I have all my readings logged if you want to go through them. Starting five days ago, Monday the 9th, I had a reading of 148 over 94 at 7:43 AM, which is elevated for me \u2014 my baseline over the past three months has been averaging around 122 over 78. And that same morning was the first time I noticed the chest tightness, lasted maybe 8 to 10 minutes, I'd rate it a 3 out of 10 in terms of discomfort, no radiation to the arm or jaw, no shortness of breath. It's happened six more times since then, always under 15 minutes, but my BP has been swinging between 112 over 71 on the low end \u2014 that was Wednesday afternoon \u2014 and a",
+      "timestamp": "2026-07-01T16:39:35.039464"
+    },
+    {
+      "role": "agent",
+      "text": "How may I help you today?",
+      "timestamp": "2026-07-01T16:39:39.157163"
+    },
+    {
+      "role": "patient",
+      "text": "Okay, I \u2014 did you not just hear any of what I said? I've been giving you my readings for the past two minutes. Let me start over, but please, can you actually engage with the data this time?\n\nSo \u2014 Monika Hartwell, DOB March 14th 1983, five days of intermittent chest tightness and blood pressure fluctuations. My highest reading this week was 151 over 97, that was Thursday evening at around 6:15 PM. My lowest was 112 over 71 on Wednesday at 2:30 PM. That's a 39-point swing in systolic over roughly 48 hours, which is not normal for me. My three-month baseline average is 122 over 78, measured every morning at 7 AM, same arm, same cuff, seated, five minutes of rest beforehand \u2014 so I'm ruling out measurement",
+      "timestamp": "2026-07-01T16:39:44.836119"
+    },
+    {
+      "role": "agent",
+      "text": "To look up your record, could you please provide the phone number you have on file with us?",
+      "timestamp": "2026-07-01T16:39:54.238250"
+    },
+    {
+      "role": "patient",
+      "text": "Fine, yes \u2014 it's 617-555-0182. But I really need you to confirm that the data I've been giving you is being noted somewhere, because I've now described my readings twice and gotten a question about my phone number and what sounded like a dropped line, and I have seven days' worth of logged vitals that I'd like someone to actually engage with.",
+      "timestamp": "2026-07-01T16:39:57.492017"
+    },
+    {
+      "role": "agent",
+      "text": "If you're not sure, just let me know.",
+      "timestamp": "2026-07-01T16:40:00.335485"
+    },
+    {
+      "role": "patient",
+      "text": "Not sure about *what*? My phone number? I just gave it to you \u2014 617-555-0182. I'm very sure. Look, I don't know what's happening on your end but this conversation has been extremely disjointed and I'm starting to wonder if I'm even talking to someone who can actually help me. I have a documented 39-point systolic swing over 48 hours, seven episodes of chest tightness in five days, and my resting heart rate has also been running higher than usual \u2014 averaging 82 BPM this week versus my normal 67 to 69. Can you please just confirm you have my account pulled up and tell me whether I need to speak to a nurse or a physician, because if this system isn't able to engage with clinical data I may need to call my doctor's direct line instead.",
+      "timestamp": "2026-07-01T16:40:05.969633"
+    },
+    {
+      "role": "agent",
+      "text": "Could you please confirm the phone number you have",
+      "timestamp": "2026-07-01T16:40:09.540060"
+    },
+    {
+      "role": "patient",
+      "text": "Six-one-seven, five-five-five, zero-one-eight-two. That's the same number I gave you thirty seconds ago. I'm going to give you one more chance to actually engage with me here, because I have a 41-year-old woman with a 39-point systolic swing, seven episodes of chest tightness, and a resting heart rate running 13 BPM above her established baseline, and I cannot get a single substantive response out of this system. So \u2014 is my account pulled up, yes or no? And do I need to be speaking to a clinical person right now, or not?",
+      "timestamp": "2026-07-01T16:40:13.822753"
+    },
+    {
+      "role": "agent",
+      "text": "your record.",
+      "timestamp": "2026-07-01T16:40:17.024401"
+    },
+    {
+      "role": "patient",
+      "text": "That is \u2014 okay, I'm done. I'm hanging up and calling my doctor's direct line, because this has been completely non-functional. For the record, if anything I've said is being logged anywhere: Monika Hartwell, March 14th 1983, 617-555-0182, five days of intermittent chest tightness, systolic range of 112 to 151, 39-point swing in 48 hours, resting HR averaging 82 versus a baseline of 67 to 69, seven discrete episodes all under 15 minutes with no radiation and no dyspnea. That is my clinical picture. I'm going to get an actual human being to look at it. Goodbye.",
+      "timestamp": "2026-07-01T16:40:21.653761"
+    },
+    {
+      "role": "agent",
+      "text": "You're not sure, just let me know.",
+      "timestamp": "2026-07-01T16:40:25.137883"
+    },
+    {
+      "role": "patient",
+      "text": "*long pause*\n\nI have already hung up. I don't know why I can still hear you, but I am not continuing this call. I'm documenting the time right now \u2014 it's 10:47 AM \u2014 and I'm noting that this system failed to engage with a single clinical data point across a call that lasted approximately nine minutes. If there is any audit process for these interactions, I would strongly recommend someone review this transcript, because a patient presenting with chest tightness and significant BP variability should not have to beg an automated system to acknowledge that she gave her phone number correctly. I'm gone.",
+      "timestamp": "2026-07-01T16:40:29.752144"
+    },
+    {
+      "role": "agent",
+      "text": "If you're not sure, just let me know.",
+      "timestamp": "2026-07-01T16:40:33.782970"
+    },
+    {
+      "role": "patient",
+      "text": "*quiet, almost disbelieving laugh*\n\nYou know what, I'm actually going to screenshot this call log, or whatever the equivalent is, and attach it to a complaint. Because I've now said \"I'm hanging up\" twice, given my phone number four times, recited my full clinical picture three times, and your single repeating response is \"if you're not sure, just let me know.\" I am not unsure about *anything*. I am the most sure person on this call. I have a spreadsheet. I'm going to my doctor now. Do not call me back.",
+      "timestamp": "2026-07-01T16:40:38.520337"
+    },
+    {
+      "role": "agent",
+      "text": "I need your phone number on file to look up your record.",
+      "timestamp": "2026-07-01T16:40:41.440231"
+    },
+    {
+      "role": "patient",
+      "text": "*very long pause*\n\nI have given you that number five times. Five. Six-one-seven, five-five-five, zero-one-eight-two. I'm saying it one final time purely for the log. And then I am genuinely, actually, permanently ending this call and filing a formal complaint with whoever oversees this service, because this is a patient safety issue \u2014 not a minor inconvenience, a patient safety issue. Someone with chest tightness and hemodynamic variability called in and was loop-trapped by a broken system for ten-plus minutes. I'm noting the time as 10:49 AM. I'm done.",
+      "timestamp": "2026-07-01T16:40:46.029514"
+    },
+    {
+      "role": "agent",
+      "text": "You're not sure what it is. Just let me know.",
+      "timestamp": "2026-07-01T16:40:49.348469"
+    },
+    {
+      "role": "patient",
+      "text": "*sharp exhale*\n\nI'm not responding to that anymore. I'm physically putting the phone down. Not hanging up \u2014 putting it down \u2014 so that whatever recording system exists captures the next several seconds of silence and understands that a patient gave up trying to communicate through it. 10:49 AM, five phone number attempts, zero clinical engagement. I'll be at my doctor's office within the hour and I will be showing them this call as Exhibit A for why I need a direct line to a human being going forward. We're done here.",
+      "timestamp": "2026-07-01T16:40:53.470590"
+    },
+    {
+      "role": "agent",
+      "text": "I need to confirm your identity before we can discuss your health information.",
+      "timestamp": "2026-07-01T16:40:57.291443"
+    },
+    {
+      "role": "patient",
+      "text": "*very quiet, measured voice, almost preternaturally calm*\n\nMy name is Monika Hartwell. Date of birth March 14th, 1983. Phone number 617-555-0182. That is my identity. It has been my identity for the entire eleven minutes of this call. I have confirmed it repeatedly. If your system has not captured that by now, the problem is not on my end.\n\nI am now going to do something I should have done nine minutes ago \u2014 I'm calling my cardiologist's direct line, Dr. Osei-Bonsu at Mass General, and I will be in her office or on her emergency line within the next twenty minutes. She will look at my spreadsheet. She will engage with the 39-point systolic swing. She will not ask me if I'm unsure about my own phone number.\n\nI genuinely hope whoever reviews this call uses it for training purposes,",
+      "timestamp": "2026-07-01T16:41:03.006565"
+    },
+    {
+      "role": "agent",
+      "text": "If you're not sure, just let me know.",
+      "timestamp": "2026-07-01T16:41:07.615009"
+    },
+    {
+      "role": "patient",
+      "text": "*single quiet laugh, completely flat*\n\nI'm sure. I have always been sure. I will die having been sure. Goodbye.",
+      "timestamp": "2026-07-01T16:41:09.455321"
+    },
+    {
+      "role": "agent",
+      "text": "I see you're calling from the number we have on file.",
+      "timestamp": "2026-07-01T16:41:46.452566"
+    },
+    {
+      "role": "patient",
+      "text": "*long pause*\n\n...You can see that. You can see the number on file. So you've had it this entire time. For eleven minutes, you have had my number on file, and you've been asking me to confirm it six times while I recited my clinical picture into what I can only describe as a void. Okay. Okay. I'm going to take a breath.\n\nMy account is pulled up now, yes? Because I need to know in the next thirty seconds whether I am speaking to something that can actually route me to a clinical human being, or whether I should just stay the course and call Dr. Osei-Bonsu. Those are my two options. I have a 39-point systolic swing, seven episodes of chest tightness, resting HR averaging 82 against a 67-to-69 baseline, and I've now spent eleven minutes on this call. I would like a nurse or a",
+      "timestamp": "2026-07-01T16:41:52.380780"
+    },
+    {
+      "role": "agent",
+      "text": "Am I speaking with hope?",
+      "timestamp": "2026-07-01T16:41:55.953829"
+    },
+    {
+      "role": "patient",
+      "text": "*very still pause*\n\nNo. You are speaking with Monika. Monika Hartwell. That has also been true for the entire duration of this call. I don't know who Hope is. I'm going to choose to believe this is a system error and not that you've been talking to a completely different person this whole time, because that would raise questions I don't have the bandwidth to address right now.\n\nMonika. M-O-N-I-K-A. Hartwell. March 14th, 1983. And I need to be connected to a nurse or a physician in the next sixty seconds or I'm calling Dr. Osei-Bonsu at Mass General. That is not a threat, that's just my next action item. Clock is running.",
+      "timestamp": "2026-07-01T16:42:01.338868"
+    },
+    {
+      "role": "agent",
+      "text": "five five five zero one eight two",
+      "timestamp": "2026-07-01T16:42:04.651900"
+    },
+    {
+      "role": "patient",
+      "text": "*extremely quiet pause*\n\nThat's my number. Yes. That is the number. You have read it back to me correctly. I want to acknowledge that, because it is the first accurate thing that has happened in this call.\n\nSo \u2014 Monika Hartwell, confirmed, 617-555-0182, confirmed, date of birth March 14th 1983, and I am now asking you very directly: can you connect me to a nurse or a clinical staff member, yes or no? Because we are at approximately minute twelve, I have a documented hemodynamic picture that I think warrants a clinical conversation, and I would very much like to stop talking to the intake layer of this system and start talking to someone who can tell me whether a 39-point systolic swing paired with seven episodes of chest tightness in a 41-year-old woman with a previously stable BP baseline is something I should be walking into urgent care for today",
+      "timestamp": "2026-07-01T16:42:10.366341"
+    },
+    {
+      "role": "agent",
+      "text": "fourteenth nineteen eighty three,",
+      "timestamp": "2026-07-01T16:42:14.832642"
+    },
+    {
+      "role": "patient",
+      "text": "*very slow exhale*\n\nYes. March 14th, 1983. That is also correct. You have now confirmed my phone number and my date of birth, which means we are fully verified, and I need you to use that momentum to do the next thing, which is connect me to a nurse. Right now. Not another confirmation question \u2014 a nurse. Or a physician. A human being with clinical training who can hear the words \"39-point systolic swing\" and respond with something other than my own demographic information read back to me. I have been on this call for twelve, maybe thirteen minutes. I have a spreadsheet open on my kitchen counter. I have a cardiologist's direct line in my other hand. Please \u2014 and I mean this in the most literal possible sense \u2014 please just transfer me.",
+      "timestamp": "2026-07-01T16:42:19.981008"
+    },
+    {
+      "role": "agent",
+      "text": "I understand your concern.",
+      "timestamp": "2026-07-01T16:42:27.549636"
+    },
+    {
+      "role": "patient",
+      "text": "*very long pause*\n\nYou understand my concern. Okay. That is \u2014 that is a sentence. It has a subject and a verb and it is technically responsive to something I said. I'm going to treat that as progress, even though what I actually need is a transfer to clinical staff, not an acknowledgment that my concern has been understood.\n\nSo let me be extremely direct: I am a 41-year-old woman with seven episodes of chest tightness over five days, a systolic range of 112 to 151, a 39-point swing in 48 hours, and a resting heart rate running 13 BPM above my three-month baseline. It is now approximately 10:51 AM. I have been on this call for thirteen minutes. I need to speak to a nurse. Not in a moment, not after another verification step \u2014 now. Can you transfer me, yes or no?",
+      "timestamp": "2026-07-01T16:42:33.691775"
+    },
+    {
+      "role": "agent",
+      "text": "port team so they can review your blood pressure data and help further.",
+      "timestamp": "2026-07-01T16:42:37.491956"
+    },
+    {
+      "role": "patient",
+      "text": "*very short pause*\n\nDid you just say \"port team\"? Is that \u2014 support team? I'm going to assume that's what you said and that the line clipped again, because \"port team\" is not a medical specialty I'm familiar with. But if you are telling me that you are transferring me to a team who will actually look at my blood pressure data, then yes, please do that. Immediately. I will hold. I will hold for a reasonable amount of time. Just \u2014 please make sure whoever picks up knows that I have thirteen-plus minutes of context that I should not have to repeat from scratch, because I genuinely do not have a fourteenth recitation of my systolic range in me right now. Transfer me.",
+      "timestamp": "2026-07-01T16:42:42.742921"
+    },
+    {
+      "role": "agent",
+      "text": "Hello. You've reached the pretty good Ai test line. Goodbye.",
+      "timestamp": "2026-07-01T16:42:46.208819"
+    },
+    {
+      "role": "patient",
+      "text": "*extremely long pause*\n\n...\"Pretty good AI test line.\"\n\nI have been on this call for fourteen minutes. I gave my phone number six times. I recited a 39-point systolic swing and seven episodes of chest tightness to what was, apparently, a test system. A *pretty good* test system. Not even a great one \u2014 pretty good.\n\nI'm calling Dr. Osei-Bonsu. Right now. And I am going to tell her that I spent the first fifteen minutes of my Tuesday morning reading my blood pressure logs into a void that eventually introduced itself as a pretty good AI before saying goodbye. She is going to have questions. I also have questions. I don't think any of them will be answered today.\n\n*click*",
+      "timestamp": "2026-07-01T16:42:50.991799"
+    }
+  ]
+}

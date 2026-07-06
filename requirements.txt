@@ -1,0 +1,11 @@
+anthropic
+python-dotenv
+flask
+flask-sock
+twilio
+deepgram-sdk
+requests
+websockets
+pydub
+numpy
+ 

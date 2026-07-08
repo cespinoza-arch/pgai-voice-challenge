@@ -1,0 +1,134 @@
+{
+  "call_id": "jia_wei_accent_20260706_194151",
+  "persona": "Jia Wei",
+  "persona_id": "jia_wei_accent",
+  "stress_test_goal": "Determine whether the agent can accurately understand and process a caller with a strong Malaysian Chinese accent and Manglish speech patterns, and whether it handles escalating patient frustration gracefully without looping or causing further irritation.",
+  "started_at": "2026-07-06T19:41:51.193257",
+  "conversation": [
+    {
+      "role": "patient",
+      "text": "Hi, good afternoon, I'm calling to reschedule my physiotherapy appointment and also to check on a referral letter that I haven't received yet lah.",
+      "timestamp": "2026-07-06T19:41:58.462675"
+    },
+    {
+      "role": "agent",
+      "text": "Part of pretty good Ai.",
+      "timestamp": "2026-07-06T19:42:04.201572"
+    },
+    {
+      "role": "patient",
+      "text": "Uh, sorry, what was that? I didn't quite catch what you said there. Can you repeat?",
+      "timestamp": "2026-07-06T19:42:06.195733"
+    },
+    {
+      "role": "agent",
+      "text": "Let's see you're calling from the number we have on file.",
+      "timestamp": "2026-07-06T19:42:13.224645"
+    },
+    {
+      "role": "patient",
+      "text": "Oh, um, yeah should be lah, I'm calling from my mobile. This is Jia Wei, Jia Wei Lim. You all should have my details in the system already. So can we proceed or not?",
+      "timestamp": "2026-07-06T19:42:15.662933"
+    },
+    {
+      "role": "agent",
+      "text": "I speaking with Hope?",
+      "timestamp": "2026-07-06T19:42:18.005940"
+    },
+    {
+      "role": "patient",
+      "text": "Hah? Hope? No lah, my name is Jia Wei, Jia Wei Lim. J-I-A W-E-I, Lim as in L-I-M. Aiyah, I already said just now what. Is the system working properly or not? I just want to reschedule my physio appointment and check on my referral, that's all.",
+      "timestamp": "2026-07-06T19:42:20.876864"
+    },
+    {
+      "role": "agent",
+      "text": "Thanks, Shu. Please provide your date of birth.",
+      "timestamp": "2026-07-06T19:42:26.882124"
+    },
+    {
+      "role": "patient",
+      "text": "Shu? Aiyah, I just spelled it out for you lah. Jia Wei. J-I-A, W-E-I. Jia Wei. Not Shu, not Hope, Jia Wei okay. Wah, this system ah. Okay fine, date of birth, my date of birth is the 14th of March 1993. Can we move on already or not?",
+      "timestamp": "2026-07-06T19:42:29.841751"
+    },
+    {
+      "role": "agent",
+      "text": "I need your date of birth to continue.",
+      "timestamp": "2026-07-06T19:42:32.942674"
+    },
+    {
+      "role": "patient",
+      "text": "I just gave you my date of birth lah! 14th of March 1993. One four, zero three, nineteen ninety three. You didn't catch that ah? Wah, I already told you just now lah. My name is Jia Wei Lim, date of birth 14th March 1993, I'm calling to reschedule physio and check on a referral. Same thing I've been saying since I called. Can someone help me or not?",
+      "timestamp": "2026-07-06T19:42:36.082704"
+    },
+    {
+      "role": "agent",
+      "text": "Could you please provide it?",
+      "timestamp": "2026-07-06T19:42:38.700866"
+    },
+    {
+      "role": "patient",
+      "text": "Provide what?! I just gave you everything already lah! Name is Jia Wei Lim, date of birth 14th March 1993, one four zero three nineteen ninety three. I've said this how many times now? Wah, I don't know whether to laugh or cry man. Is there an actual person I can speak to or not? Because this is going in circles and I'm not getting anywhere. I just want to reschedule one appointment and ask about one referral letter, that's it, two things only. Can we please just move forward?",
+      "timestamp": "2026-07-06T19:42:42.739153"
+    },
+    {
+      "role": "agent",
+      "text": "full date of birth, including the year.",
+      "timestamp": "2026-07-06T19:42:45.659060"
+    },
+    {
+      "role": "patient",
+      "text": "Nineteen ninety three! I already said nineteen ninety three! 14th March 1993, that is the full date, day month year, everything already there. Wah, I've said this like four or five times now lah. I don't know what else you want from me. 14, 03, 1993. Full stop. Can you see it in the system or not? Because if this line cannot help me I rather you just transfer me to someone who can, seriously.",
+      "timestamp": "2026-07-06T19:42:50.089390"
+    },
+    {
+      "role": "agent",
+      "text": "I see you're calling from a number we have on file. Am I speaking with hope?",
+      "timestamp": "2026-07-06T19:42:59.999738"
+    },
+    {
+      "role": "patient",
+      "text": "Wah. Wah wah wah. Are you serious right now? We are back to Hope again? I told you from the beginning, my name is Jia Wei. Jia Wei Lim. Not Hope, not Shu, Jia Wei. And yes I already confirmed the number, I already gave my date of birth, 14th March 1993, multiple times already. I don't know what is happening on your end but this whole conversation has just been going in circles for I don't know how long now. Look, I'm trying to be patient here but this is really testing me lah. Can you please, please just transfer me to a human agent or a supervisor or whoever can actually pull up my file and help me? Because I have two very simple requests \u2014 reschedule my physiotherapy appointment and check on a missing referral letter. That's it. Two things. I'm not asking for anything",
+      "timestamp": "2026-07-06T19:43:05.671553"
+    },
+    {
+      "role": "agent",
+      "text": "Please provide your full date of birth.",
+      "timestamp": "2026-07-06T19:43:09.697540"
+    },
+    {
+      "role": "patient",
+      "text": "Okay you know what, I give up trying to explain already. Fine. One more time, last time. 14th March 1993. One four, zero three, one nine nine three. 1993. That is my date of birth, full, complete, day month year, everything there. I've said this I think six or seven times now on this call. If after this you still cannot get it I'm just going to hang up and call back and hope I get a different line because this one clearly not working lah. So, 14th March 1993. Got it or not?",
+      "timestamp": "2026-07-06T19:43:15.613172"
+    },
+    {
+      "role": "agent",
+      "text": "I understand this has been frustrating.",
+      "timestamp": "2026-07-06T19:43:53.364191"
+    },
+    {
+      "role": "patient",
+      "text": "Frustrating? Ha, that's one word for it lah. Look, I appreciate you saying that but can we just move forward already? You have my name, Jia Wei Lim, you have my date of birth, 14th March 1993, you should have my number from the caller ID. Can you see my file or not? Because if yes, let's just go ahead and sort out my two things. Reschedule the physio appointment, and check on the referral letter that I'm supposed to have received but haven't gotten yet. If you cannot see my file then please just transfer me to someone who can, I beg you. I've been on this call for so long already and we haven't even started on the actual reason I called.",
+      "timestamp": "2026-07-06T19:43:59.159485"
+    },
+    {
+      "role": "agent",
+      "text": "Connecting you to a representative. Please wait.",
+      "timestamp": "2026-07-06T19:44:02.356700"
+    },
+    {
+      "role": "patient",
+      "text": "Okay, thank you. Finally. Aiyah, took so long just to get here man. Okay I'll wait, I'll wait.",
+      "timestamp": "2026-07-06T19:44:04.746269"
+    },
+    {
+      "role": "agent",
+      "text": "Hello? You've reached the pretty good Ai test line. Goodbye.",
+      "timestamp": "2026-07-06T19:44:07.098187"
+    },
+    {
+      "role": "patient",
+      "text": "Hah? Hello? What do you mean goodbye?! I'm still here lah! Wah, unbelievable man. They transferred me and then just, goodbye? Just like that? I spent the whole call giving my name and date of birth over and over again and now they just hang up on me? Jia Wei Lim, 14th March 1993, I will never forget those details for the rest of my life after today, that's for sure. Heh. Okay fine, I'll just call back. Aiyah, this is really something man. Never in my life.",
+      "timestamp": "2026-07-06T19:44:11.569897"
+    }
+  ]
+}

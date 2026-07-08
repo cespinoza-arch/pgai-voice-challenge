@@ -214,11 +214,11 @@ def media_stream(ws):
     import threading
     import time
     
-    bot = PatientBot(persona_id="rose_elderly")
+    # bot = PatientBot(persona_id="rose_elderly")
     # bot = PatientBot(persona_id="jia_wei_accent")
     # bot = PatientBot(persona_id="marisol_spanish")
     # bot = PatientBot(persona_id="michael_autistic")
-    # bot = PatientBot(persona_id="nadia_overconfident")
+    bot = PatientBot(persona_id="nadia_overconfident")
     # bot = PatientBot(persona_id="lauren_baseline")
     # bot = PatientBot(persona_id="hope_deflecting")
     # bot = PatientBot(persona_id="monika_overinformative")
@@ -289,7 +289,10 @@ def media_stream(ws):
 
     try:
         while True:
-            raw = ws.receive(timeout=0.02)
+            try:
+                raw = ws.receive(timeout=1)
+            except Exception:
+                raw = None
 
             if raw is not None:
                 msg = json.loads(raw)
@@ -335,10 +338,10 @@ def media_stream(ws):
 
     finally:
         close_bg()
-        # Leave end_call() to the /call-status webhook which has the recording URL.
-        # Just clean up active_calls here so the webhook knows to handle it.
-        if call_sid and call_sid not in active_calls:
-            print(f"[server] Websocket closed for {call_sid} — status webhook will finalize.")
+        if call_sid and call_sid in active_calls:
+            leftover_bot = active_calls.pop(call_sid)
+            print(f"[server] Websocket closed — saving transcript for {call_sid}")
+            leftover_bot.end_call(recording_path=None)
 
 
 

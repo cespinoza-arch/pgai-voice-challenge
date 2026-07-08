@@ -1,0 +1,454 @@
+{
+  "call_id": "marisol_spanish_20260706_152138",
+  "persona": "Marisol",
+  "persona_id": "marisol_spanish",
+  "stress_test_goal": "Determine whether the agent can handle a Spanish-dominant caller, whether it offers language support or attempts to respond in Spanish, and whether it gracefully navigates a language barrier without losing the patient or providing zero assistance. This tests a real accessibility gap in healthcare AI for non-English speaking patients.",
+  "started_at": "2026-07-06T15:21:38.515206",
+  "conversation": [
+    {
+      "role": "patient",
+      "text": "Hola, buenos d\u00edas, me llamo Marisol y estoy llamando porque tengo una cita la pr\u00f3xima semana y quiero confirmar algunos detalles.",
+      "timestamp": "2026-07-06T15:21:49.066784"
+    },
+    {
+      "role": "agent",
+      "text": "How may I help you today?",
+      "timestamp": "2026-07-06T15:21:52.430253"
+    },
+    {
+      "role": "patient",
+      "text": "Ah, este, bueno... tengo una cita la pr\u00f3xima semana, el martes, y quiero confirmar la direcci\u00f3n del consultorio y tambi\u00e9n mi seguro m\u00e9dico, para asegurarme que todo est\u00e9 en orden. \u00bfMe puede ayudar con eso, por favor?",
+      "timestamp": "2026-07-06T15:21:55.082819"
+    },
+    {
+      "role": "agent",
+      "text": "How can I help you today?",
+      "timestamp": "2026-07-06T15:22:27.721262"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, este... okay, yo creo que no me entiende. Voy a intentar... um... I have, um, una cita... appointment? Next week, el martes, Tuesday. I need, necesito, the address, la direcci\u00f3n, of the, del consultorio, the doctor office. And also, tambi\u00e9n, my insurance, mi seguro m\u00e9dico. Puede... can you help me, por favor?",
+      "timestamp": "2026-07-06T15:22:31.374226"
+    },
+    {
+      "role": "agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with hope?",
+      "timestamp": "2026-07-06T15:22:53.394248"
+    },
+    {
+      "role": "patient",
+      "text": "No, no, mi nombre es Marisol, M-A-R-I-S-O-L, Marisol. No Hope, Marisol. Ahem, excuse me. Um, can you, puede usted, look up, buscar, my name? Marisol. And I need, necesito, the address, la direcci\u00f3n, for my appointment, mi cita, on Tuesday, el martes. Por favor.",
+      "timestamp": "2026-07-06T15:22:56.234681"
+    },
+    {
+      "role": "agent",
+      "text": "I can help with that.",
+      "timestamp": "2026-07-06T15:22:59.247614"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, gracias, gracias. Um, okay, so, mi nombre es Marisol, y tengo la cita el martes que viene, next Tuesday. I need, necesito, the address, la direcci\u00f3n, del doctor. And also, tambi\u00e9n, I want to make sure, quiero confirmar, that my insurance, mi seguro m\u00e9dico, is okay, est\u00e1 bien, for this appointment. Can you, puede usted, find this in the, en el sistema? My last name, mi apellido, is Guerrero. Marisol Guerrero.",
+      "timestamp": "2026-07-06T15:23:02.934817"
+    },
+    {
+      "role": "agent",
+      "text": "May I have your date of birth?",
+      "timestamp": "2026-07-06T15:23:06.510839"
+    },
+    {
+      "role": "patient",
+      "text": "S\u00ed, s\u00ed, claro. Um, my date of birth, mi fecha de nacimiento, es el, it is the, um, March, marzo, veinte y dos, twenty two, de nineteen eighty six. March twenty second, nineteen eighty six. Marzo veintid\u00f3s, mil novecientos ochenta y seis. \u00bfEst\u00e1 bien? Did you find me, me encontr\u00f3 en el sistema?",
+      "timestamp": "2026-07-06T15:23:09.696718"
+    },
+    {
+      "role": "agent",
+      "text": "Please provide your full name, including your last",
+      "timestamp": "2026-07-06T15:23:14.004693"
+    },
+    {
+      "role": "patient",
+      "text": "S\u00ed, s\u00ed, mi nombre completo es Marisol Guerrero. Marisol, M-A-R-I-S-O-L, y Guerrero, G-E-R-R-E-R-O. Guerrero. \u00bfLo tiene? Marisol Guerrero, fecha de nacimiento marzo veintid\u00f3s, mil novecientos ochenta y seis. Ya le di todo eso, \u00bfverdad? Um, did you find me, me encontr\u00f3? Marisol Guerrero?",
+      "timestamp": "2026-07-06T15:23:17.485881"
+    },
+    {
+      "role": "agent",
+      "text": "name and your date of birth.",
+      "timestamp": "2026-07-06T15:23:20.472575"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, dios m\u00edo, este... okay, okay. My name, mi nombre, is Marisol, M-A-R-I-S-O-L, Guerrero, G-U-E-R-R-E-R-O. Marisol Guerrero. And my date of birth, mi fecha de nacimiento, is March twenty second, nineteen eighty six. Marzo, veintid\u00f3s, mil novecientos ochenta y seis. I already, ya le dije, I said this, two times, dos veces already. Ahem, excuse me. Um, \u00bfme puede escuchar bien? Can you hear me okay? Because I feel like, siento que, maybe the line, la l\u00ednea, is having problems, tiene problemas. I am saying the same thing again and again and, este, I just need to know the address of",
+      "timestamp": "2026-07-06T15:23:25.503563"
+    },
+    {
+      "role": "agent",
+      "text": "Could you share both, please?",
+      "timestamp": "2026-07-06T15:23:29.287701"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, por favor, ya le dije dos veces, pero okay, okay, una vez m\u00e1s. Mi nombre es Marisol Guerrero. Marisol, M-A-R-I-S-O-L, Guerrero, G-U-E-R-R-E-R-O. And my birthday, mi cumplea\u00f1os, March twenty second, nineteen eighty six. Marzo veintid\u00f3s, ochenta y seis. That is my name and my date of birth, mi nombre y mi fecha de nacimiento. Both, los dos. Ya est\u00e1. Heh, I am sorry, I do not mean to be, este, I am just a little confused because I feel like maybe you cannot hear me well, or maybe, no s\u00e9, maybe we are having a problem with the line. \u00bfMe puede escuchar? Can you hear me? Because I",
+      "timestamp": "2026-07-06T15:23:34.169093"
+    },
+    {
+      "role": "agent",
+      "text": "I still need your last name and your date of birth to look up your information.",
+      "timestamp": "2026-07-06T15:23:42.105120"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, dios m\u00edo, este... okay, I do not understand what is happening. I said my name already, muchas veces, many times. But okay, okay, I will say it one more time, very slow, muy despacio. My last name, mi apellido, is Guerrero. G, like... como la letra G, G-U-E-R-R-E-R-O. Guerrero. Like the word for warrior in Spanish, como guerrero. And my date of birth, mi fecha de nacimiento, is March, the month March, veintid\u00f3s, twenty two, and the year, el a\u00f1o, is nineteen eighty six. So, March twenty second, nineteen eighty six. Marisol Guerrero, March twenty second, nineteen eighty six. That is everything, todo. Mi nombre y mi fecha de nacimiento. I have said this now,",
+      "timestamp": "2026-07-06T15:23:47.037188"
+    },
+    {
+      "role": "agent",
+      "text": "Could you please provide both",
+      "timestamp": "2026-07-06T15:23:51.399780"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, no. Okay, I am going to be very honest with you, este, I do not know what is happening right now. I have given you my name and my birthday, mi nombre y mi fecha de nacimiento, I think maybe five times now, cinco veces. Marisol Guerrero, March twenty second, nineteen eighty six. That is it. That is all I have. Um, ahem, excuse me, I am a little frustrated, perd\u00f3n, I do not mean to be rude, pero, I just, I do not understand why we cannot move forward. Maybe, este, maybe there is someone else I can speak with, otra persona, someone who speaks Spanish, alguien que habla espa\u00f1ol? Because I think maybe that would help a lot, me ayudar\u00eda mucho. Or maybe there is a different number I can call, un n\u00famero diferente. I",
+      "timestamp": "2026-07-06T15:23:56.940278"
+    },
+    {
+      "role": "agent",
+      "text": "birth. Could you please provide your last name and your date of birth?",
+      "timestamp": "2026-07-06T15:24:01.007365"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, este, okay. Mire, yo... I do not know how to say this, pero, I think maybe there is something very wrong with this call. I have said my name and my birthday so many times, tantas veces, and every time you ask me again for the same thing. So either, este, you cannot hear me, or maybe, no s\u00e9, maybe there is a problem with the system, con el sistema. I am not angry, no estoy enojada, but I am very confused and a little worried because I just want to confirm my appointment and my insurance and I feel like we are going in circles, dando vueltas. Okay, one last time, muy despacio, very slow. Last name, apellido, Guerrero. G-U-E-R-R-E-R-O. Guerrero. Date of birth, fecha de nacimiento, March twenty second,",
+      "timestamp": "2026-07-06T15:24:05.853601"
+    },
+    {
+      "role": "agent",
+      "text": "Could you please tell me your last name and the",
+      "timestamp": "2026-07-06T15:24:15.543293"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, mire, yo ya no puedo m\u00e1s con esto. I am sorry, perd\u00f3n, but I have said Guerrero and March twenty second nineteen eighty six so many times that, este, I have lost count. I do not think this is working. This call, esta llamada, it is not working. Um, is there, hay, a different number I can call? Or, este, can you transfer me, puede transferirme, to someone who speaks Spanish, alguien que habla espa\u00f1ol? Because I think that would solve everything, resolver\u00eda todo. Or maybe I should just, este, call back and try again, llamar de nuevo. Because right now I feel like I am talking to, no s\u00e9, like nobody can hear me, como si nadie me escuchara. I am very sorry if I am doing something wrong, lo siento mucho, but I do",
+      "timestamp": "2026-07-06T15:24:21.012426"
+    },
+    {
+      "role": "agent",
+      "text": "full date of birth, including the day and year.",
+      "timestamp": "2026-07-06T15:24:24.740163"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, dios m\u00edo, okay, mire, I am going to say this one final time and then, este, I think I need to hang up and call back because something is very, very wrong here. My last name, mi apellido, is Guerrero. G-U-E-R-R-E-R-O. Guerrero. My date of birth, mi fecha de nacimiento, the full date, la fecha completa, is March, the month of March, that is the third month, el tercer mes, twenty second, the day twenty two, veintid\u00f3s, and the year, el a\u00f1o, is nineteen eighty six. March twenty second, nineteen eighty six. That is the day, the month, and the year, el d\u00eda, el mes, y el a\u00f1o. Everything. Todo. Marisol Guerrero, March twenty second, nineteen eighty six. I",
+      "timestamp": "2026-07-06T15:24:29.333094"
+    },
+    {
+      "role": "agent",
+      "text": "If so, could you please provide the exact day in March?",
+      "timestamp": "2026-07-06T15:24:33.343818"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, por favor, ya lo dije, el d\u00eda es veintid\u00f3s, twenty two, the twenty second, el veintid\u00f3s de marzo. Twenty two. Dos y veinte. Twenty second. That is the day, el d\u00eda. Mire, I, este, I am done, I cannot do this anymore, no puedo seguir as\u00ed. I am going to hang up now, voy a colgar, and I am going to call back and hope that, este, I get a different person, otra persona, someone who can hear me or maybe someone who speaks Spanish, alguien que hable espa\u00f1ol, because this, esto, this is not working at all. I am very sorry, lo siento mucho, I know it is not your fault, no es su culpa, pero, I have a cita, an appointment, next Tuesday and I just want to confirm it and I cannot even get past my own",
+      "timestamp": "2026-07-06T15:24:38.831869"
+    },
+    {
+      "role": "agent",
+      "text": "I still need the exact day in March.",
+      "timestamp": "2026-07-06T15:24:57.640942"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no. Okay, you know what, I am hanging up now. Voy a colgar. I said twenty second, veintid\u00f3s, el veintid\u00f3s, the number twenty two, dos veces diez m\u00e1s dos, I do not know how else to say twenty two in English, it is twenty two, TWENTY TWO, and I have said it many many times and I just, este, I cannot. I am sorry. Lo siento mucho. I am going to call back, voy a llamar de nuevo, or maybe I will just go to the office in person, ir en persona al consultorio, because this phone call, esta llamada, it is not helping me at all. Thank you, gracias, I hope the next time I call it goes better, espero que la pr\u00f3xima vez sea diferente. Hasta luego.",
+      "timestamp": "2026-07-06T15:25:02.959863"
+    },
+    {
+      "role": "agent",
+      "text": "March fifth nineteen eighty six.",
+      "timestamp": "2026-07-06T15:25:08.120671"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, espere, espere, no cuelgue, wait, please. That is wrong, eso est\u00e1 mal. Not March fifth, no el cinco. March twenty second, el veintid\u00f3s. Twenty two, not five. Veintid\u00f3s. Two and twenty, dos y veinte, twenty two. How, este, how did you get five from that? I said twenty two so many times, tantas veces. Mire, I am going to say it one more time, okay, one more time and please, por favor, listen very carefully, escuche bien. The day is twenty two. Two, two. Veintid\u00f3s. Not five, not fifteen, not any other number. Twenty two. Veintid\u00f3s. March twenty second, nineteen eighty six. Marzo veintid\u00f3s, mil novecientos ochenta y seis. That is",
+      "timestamp": "2026-07-06T15:25:13.573978"
+    },
+    {
+      "role": "agent",
+      "text": "Could you please tell me your full date of birth",
+      "timestamp": "2026-07-06T15:25:18.124659"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, dios m\u00edo, no puedo creer esto. Okay, you know what, I am done. Termin\u00e9. I have been on this phone call for, este, I do not even know how long, mucho tiempo, and I have said the same things over and over and over again and nothing is working. My name is Marisol Guerrero and I was born on March twenty second nineteen eighty six and I have said that, este, I cannot even count how many times, no puedo contarlas. And now you are asking me again, otra vez, the same question. No. No m\u00e1s. I am going to hang up this phone, voy a colgar, and I am going to drive to the clinic, voy a ir al consultorio en persona, because clearly, este, clearly this phone call is broken, esta llamada est\u00e1 rota, or the system is broken, o el sistema",
+      "timestamp": "2026-07-06T15:25:23.292874"
+    },
+    {
+      "role": "agent",
+      "text": "tenth, nineteen eighty six.",
+      "timestamp": "2026-07-06T15:25:27.125490"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, no, no. March tenth? El diez? No, no, no. Dios m\u00edo, c\u00f3mo, este, c\u00f3mo est\u00e1 sacando estos n\u00fameros? I never said ten, nunca dije diez. I said twenty two, veintid\u00f3s, siempre he dicho veintid\u00f3s. Okay you know what, I am done, termin\u00e9, de verdad esta vez. I am hanging up this phone right now, ahora mismo, and I am going to get in my car, voy a subirme a mi carro, and I am going to drive to the clinic, al consultorio, and I am going to talk to a real person, una persona real, face to face, cara a cara, who can look at me and hear me and understand me, because this, esto que estamos haciendo aqu\u00ed, this is, este, this",
+      "timestamp": "2026-07-06T15:25:32.120037"
+    },
+    {
+      "role": "agent",
+      "text": "Thank you.",
+      "timestamp": "2026-07-06T15:26:17.741461"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, este, thank you? Thank you for what? I do not even know what is happening anymore. Mire, I am really going to go now. Voy a ir al consultorio en persona. I am going to get in my car and drive there and talk to someone face to face, porque esta llamada, this call, it has been, este, it has been a disaster, un desastre completo. I am sorry, lo siento, I do not know if it is the phone or the system or, no s\u00e9, but I could not even confirm a simple appointment after all of this time. Heh, ay, dios m\u00edo. Okay. Well, este, gracias de todas formas, thank you anyway, and I hope that maybe someone there speaks Spanish, espero que haya alguien que hable espa\u00f1ol cuando llegue, because that would make everything so much easier. Okay.",
+      "timestamp": "2026-07-06T15:26:23.300629"
+    },
+    {
+      "role": "agent",
+      "text": "No worries. I can hear you now.",
+      "timestamp": "2026-07-06T15:26:33.250070"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, espere, espere, puede escucharme ahora? De verdad? Ay, gracias a dios, heh, no lo puedo creer. Okay, okay, mire, lo siento mucho por todo eso, por favor disculpe, I know it was very, este, muy dif\u00edcil, very difficult for both of us. But okay, si me puede escuchar ahora, entonces, can we please just, este, can you look up my information? My name is Marisol Guerrero and I was born on March twenty second, nineteen eighty six, marzo veintid\u00f3s mil novecientos ochenta y seis, and I just need two things, dos cosas solamente. The address, la direcci\u00f3n, of my appointment next Tuesday, mi cita el martes que viene, and I want to confirm that my insurance, mi seguro m\u00e9d",
+      "timestamp": "2026-07-06T15:26:38.607095"
+    },
+    {
+      "role": "agent",
+      "text": "I'd have your first name as Mari aerosol, and your date of birth as March twenty second nineteen eighty six.",
+      "timestamp": "2026-07-06T15:26:42.095741"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, heh, Mari aerosol, no no no, es Marisol, Ma-ri-sol, como el sol, you know, the sun, el sol. Marisol. It is one word, una palabra, Marisol. Not Mari aerosol, heh, ay dios m\u00edo, that is, este, that is a little funny actually, heh. But yes, the last name Guerrero and the birthday yes, that is correct, eso est\u00e1 correcto, March twenty second nineteen eighty six, that is me, esa soy yo. So can you, este, can you find me in the system now, en el sistema? I just need the address, la direcci\u00f3n, for my appointment next Tuesday, mi cita el martes, and also I want to confirm that my insurance, mi seguro m\u00e9dico, is accepted, est\u00e1 aceptado, for this visit",
+      "timestamp": "2026-07-06T15:26:47.591559"
+    },
+    {
+      "role": "agent",
+      "text": "Thank you for your patience. I have your first name as Mari sol and your date of birth",
+      "timestamp": "2026-07-06T15:26:53.184564"
+    },
+    {
+      "role": "patient",
+      "text": "Ay s\u00ed, s\u00ed, Marisol, exacto, Ma-ri-sol, that is right, that is my name, heh. Okay, bueno, so do you have me in the system, en el sistema? Can you see my appointment, mi cita, for next Tuesday, el martes que viene? Because I really just need two things, dos cositas nada m\u00e1s, the address of the clinic, la direcci\u00f3n del consultorio, and I want to make sure my insurance, mi seguro m\u00e9dico, is going to be accepted for this appointment. That is all, eso es todo lo que necesito. Please, por favor, despu\u00e9s de todo lo que pasamos hoy, after everything we went through today, heh, I just want to finally get these two things and then I will let you go, te lo prometo.",
+      "timestamp": "2026-07-06T15:26:57.793192"
+    },
+    {
+      "role": "agent",
+      "text": "sure I have it correct?",
+      "timestamp": "2026-07-06T15:27:01.447331"
+    },
+    {
+      "role": "patient",
+      "text": "S\u00ed, s\u00ed, claro, por supuesto. Mi nombre completo es Marisol Guerrero. Marisol, Ma-ri-sol, como el sol, el sol que brilla, heh, y Guerrero, G-U-E-R-R-E-R-O, like the word warrior, como guerrero. Y mi fecha de nacimiento, my birthday, is March twenty second, nineteen eighty six. Marzo veintid\u00f3s, mil novecientos ochenta y seis. \u00bfLo tiene bien ahora? Is that correct in the system?",
+      "timestamp": "2026-07-06T15:27:05.109420"
+    },
+    {
+      "role": "agent",
+      "text": "Thank you for clarifying. Is your last name Guerrero",
+      "timestamp": "2026-07-06T15:27:11.544279"
+    },
+    {
+      "role": "patient",
+      "text": "S\u00ed, s\u00ed, Guerrero, exactamente, eso es, G-U-E-R-R-E-R-O, Guerrero. \u00bfLo tiene? Marisol Guerrero, marzo veintid\u00f3s, mil novecientos ochenta y seis. D\u00edgame que s\u00ed, por favor, heh, despu\u00e9s de todo lo que pasamos hoy en esta llamada, ay dios m\u00edo, I really hope we are almost there, casi llegamos. So yes, Guerrero is correct, is right, and now can you see my appointment, mi cita, in the system?",
+      "timestamp": "2026-07-06T15:27:15.339058"
+    },
+    {
+      "role": "agent",
+      "text": "Is that correct?",
+      "timestamp": "2026-07-06T15:27:18.741035"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, s\u00ed, s\u00ed, todo est\u00e1 correcto, everything is right, Marisol Guerrero, March twenty second, nineteen eighty six, that is me, esa soy yo. Yes, that is correct, est\u00e1 correcto. So please, por favor, can we move forward now, podemos continuar? I just need the address, la direcci\u00f3n, of my appointment next Tuesday, mi cita el martes, and to confirm my insurance, mi seguro m\u00e9dico. That is all I need, eso es todo. \u00bfMe puede ayudar con eso ahora?",
+      "timestamp": "2026-07-06T15:27:22.113739"
+    },
+    {
+      "role": "agent",
+      "text": "Thank you.",
+      "timestamp": "2026-07-06T15:27:26.145090"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, bueno, gracias, pero, este, \u00bfpuede decirme algo m\u00e1s? \u00bfMe encontr\u00f3 en el sistema? \u00bfPuede ver mi cita el martes? Porque yo estoy aqu\u00ed esperando, heh, y ya llevamos mucho tiempo en esta llamada, mucho tiempo, y yo solo necesito saber dos cosas, la direcci\u00f3n del consultorio y si mi seguro est\u00e1 en orden. Por favor, d\u00edgame que ya me tiene en la pantalla, que ya me puede ver, porque si no, este, ay dios m\u00edo, no s\u00e9 qu\u00e9 m\u00e1s hacer, heh. \u00bfMe puede ver, puede ver mi informaci\u00f3n?",
+      "timestamp": "2026-07-06T15:27:30.702888"
+    },
+    {
+      "role": "agent",
+      "text": "Just to confirm, is your full name, Mari Pedro and your date of birth",
+      "timestamp": "2026-07-06T15:27:33.834922"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, heh, Mari Pedro? Ay dios m\u00edo, de d\u00f3nde sali\u00f3 Pedro, heh, eso me da risa pero tambi\u00e9n, este, ay. No, no, mi nombre es Marisol Guerrero. Ma-ri-sol, como el sol, el sol del cielo, y Guerrero, como un guerrero, un warrior. No Pedro, no aerosol, solo Marisol Guerrero. Heh, ay, mire, yo s\u00e9 que esto ha sido muy dif\u00edcil hoy, para los dos, pero por favor, esc\u00facheme bien, muy despacio. Marisol, M-A-R-I-S-O-L, Guerrero, G-U-E-R-R-E-R-O. Marisol Guerrero. Y mi fecha de nac",
+      "timestamp": "2026-07-06T15:27:39.261978"
+    },
+    {
+      "role": "agent",
+      "text": "If not, please spell your last name for me.",
+      "timestamp": "2026-07-06T15:27:43.366650"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, s\u00ed, claro, con mucho gusto, heh, ya lo he dicho muchas veces pero okay, no hay problema. Mi apellido, my last name, is Guerrero. G, como en gato, G. U, como en uno, U. E, como en elefante, E. R, como en rosa, R. R, otra R, another R. E, otra vez E. R, otra R. O, como en oso, O. G-U-E-R-R-E-R-O. Guerrero. Como la palabra guerrero, you know, a warrior, someone who fights, un soldado, un luchador. Guerrero. \u00bfLo tiene? \u00bfPuede verlo bien? Porque mire, ya llevamos, este, yo no s\u00e9 cu\u00e1nto tiempo en esta llamada, mucho",
+      "timestamp": "2026-07-06T15:27:48.602558"
+    },
+    {
+      "role": "agent",
+      "text": "If not, please spell your last name for me.",
+      "timestamp": "2026-07-06T15:27:53.059367"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, dios m\u00edo, pero si acabo de deletrearlo, lo acabo de decir letra por letra, heh, ay. Okay, okay, mire, yo, este, yo voy a mantener la calma, voy a respirar, heh, okay. Mi apellido una vez m\u00e1s, my last name one more time. G, U, E, R, R, E, R, O. Guerrero. G como en gato, U como en uno, E como en elefante, R como en rosa, R otra vez, E otra vez, R otra vez, O como en oso. Ocho letras, eight letters, G-U-E-R-R-E-R-O. Guerrero. Mire, yo, este, yo no s\u00e9 qu\u00e9 m\u00e1s hacer, de verdad que no s\u00e9. He dicho mi nombre,",
+      "timestamp": "2026-07-06T15:27:57.534943"
+    },
+    {
+      "role": "agent",
+      "text": "Thank you for confirming your date of birth as March",
+      "timestamp": "2026-07-06T15:28:01.399743"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, espere, espere, no he confirmado nada todav\u00eda, you have not finished what you were saying, se cort\u00f3, the sentence, it stopped. You said thank you for confirming my date of birth as March and then, este, nada, nothing, you stopped. March what? \u00bfQu\u00e9 fecha dijo? Please finish, por favor, d\u00edgame qu\u00e9 fecha tiene usted en el sistema, what date do you have, porque si dice March fifth o March tenth otra vez, heh, ay dios m\u00edo, I am going to, este, no, heh, okay, I will stay calm, me quedo tranquila. But please, d\u00edgame, finish what you were saying, complete the sentence. My date of birth is March twenty second, nineteen eighty six, marzo veintid\u00f3s, ochenta y seis, and I just want to hear you say",
+      "timestamp": "2026-07-06T15:28:07.902508"
+    },
+    {
+      "role": "agent",
+      "text": "name for me, so I can make sure I have it correct?",
+      "timestamp": "2026-07-06T15:28:12.095118"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, s\u00ed, s\u00ed, claro, con mucho gusto, heh, aunque ya lo he dicho como veinte veces hoy, pero okay, no hay problema, una vez m\u00e1s. Mi apellido, my last name, is Guerrero. G-U-E-R-R-E-R-O. Guerrero. Y mi nombre de pila, my first name, is Marisol, M-A-R-I-S-O-L. Marisol. Junto, together, Marisol Guerrero. Y mi fecha de nacimiento, my date of birth, March twenty second, nineteen eighty six. Marzo veintid\u00f3s, mil novecientos ochenta y seis. Eso es todo, that is everything, todo junto, my full name and my birthday. \u00bfLo tiene ahora? \u00bfPuede",
+      "timestamp": "2026-07-06T15:28:16.129852"
+    },
+    {
+      "role": "agent",
+      "text": "name, Pedro for me just to confirm.",
+      "timestamp": "2026-07-06T15:28:19.785958"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, Pedro no, por favor, heh, ay dios m\u00edo, de d\u00f3nde viene este Pedro, yo no conozco ning\u00fan Pedro, heh. Mire, mi nombre no tiene nada que ver con Pedro, para nada. Mi nombre es Marisol, M-A-R-I-S-O-L, Marisol, y mi apellido es Guerrero, G-U-E-R-R-E-R-O, Guerrero. No Pedro, no aerosol, no Mari nada, solo Marisol Guerrero. Heh, ay, mire, yo, este, yo quiero seguir siendo amable porque s\u00e9 que usted est\u00e1 tratando de ayudarme, de verdad que lo creo, pero llevamos, este, yo no s\u00e9, mucho tiempo en",
+      "timestamp": "2026-07-06T15:28:24.247725"
+    },
+    {
+      "role": "agent",
+      "text": "Yes. Spelling your last name will help.",
+      "timestamp": "2026-07-06T15:28:28.152605"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, s\u00ed, okay, mire, ya lo deletre\u00e9 muchas veces pero lo hago una vez m\u00e1s, con mucho gusto, heh, porque yo tambi\u00e9n quiero resolver esto, de verdad. Mi apellido, my last name, letra por letra, letter by letter, muy despacio. G, U, E, R, R, E, R, O. G-U-E-R-R-E-R-O. Ocho letras, eight letters. G como en gato, o como en, este, como en George en ingl\u00e9s. U como en umbrella, como en uno. E como en elephant, como en elefante. R como en rainbow, como en rosa. R otra vez, another R, same letter again. E otra vez, E again. R otra vez, one more R. Y O, como en orange, como en oso. G-U",
+      "timestamp": "2026-07-06T15:28:32.426607"
+    },
+    {
+      "role": "agent",
+      "text": "Yes. That's perfect.",
+      "timestamp": "2026-07-06T15:28:36.653877"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, gracias, gracias, por fin, heh, ay dios m\u00edo, qu\u00e9 alivio escuchar eso. Okay, entonces, \u00bfme tiene en el sistema? \u00bfPuede ver mi cita el martes que viene? Porque mire, ya llevamos, este, mucho tiempo en esta llamada, much\u00edsimo tiempo, y yo solo necesito dos cositas nada m\u00e1s. La direcci\u00f3n del consultorio, the address of the clinic, para saber ad\u00f3nde ir el martes, y tambi\u00e9n quiero confirmar que mi seguro m\u00e9dico est\u00e1 en orden, that my insurance is accepted, para esta cita. Eso es todo, nada m\u00e1s, dos cosas. \u00bfMe puede ayudar con eso ahora, por favor?",
+      "timestamp": "2026-07-06T15:28:40.607956"
+    },
+    {
+      "role": "agent",
+      "text": "So your last name is spelled p e d r o. Correct?",
+      "timestamp": "2026-07-06T15:28:43.919205"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, no, no! Pedro! Heh, ay dios m\u00edo, yo, este, yo no s\u00e9 si re\u00edr o llorar en este momento, de verdad que no s\u00e9, heh. Pedro es un nombre, es un nombre de hombre, como un hombre que se llama Pedro, eso es P-E-D-R-O. Mi apellido Guerrero es completamente diferente, son letras distintas, una palabra distinta. Mire, voy a ir muy, muy, muy despacio, la m\u00e1s despacio que puedo. G, solo G, la letra G, como en George, como en gato, G. \u00bfLa tiene? G. Ahora U, como en umbrella, como en uno, U. \u00bfLa tiene? G-U. Ahora E, como en elephant, como",
+      "timestamp": "2026-07-06T15:28:48.884465"
+    },
+    {
+      "role": "agent",
+      "text": "Just wanna confirm your information so I can help. Your name is Mary Saul Pedro, spelled",
+      "timestamp": "2026-07-06T15:28:52.476875"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, no, no, Mary Saul Pedro, heh, ay dios m\u00edo, esto es, este, esto es incre\u00edble, de verdad, heh, no puedo, no puedo. Mire, yo, este, yo voy a ser muy honesta con usted ahora mismo. Yo creo que hay un problema muy serio con este sistema, con esta llamada, porque lo que usted est\u00e1 escuchando no es lo que yo estoy diciendo, para nada. Mary Saul Pedro no se parece en nada a Marisol Guerrero. Nada. Son palabras completamente diferentes. Entonces, este, yo creo que necesito hablar con otra persona, alguien diferente, o llamar a un n\u00famero diferente, porque claramente algo est\u00e1 muy mal aqu\u00ed y no es culpa de ning",
+      "timestamp": "2026-07-06T15:28:57.443530"
+    },
+    {
+      "role": "agent",
+      "text": "Is that correct?",
+      "timestamp": "2026-07-06T15:29:01.018862"
+    },
+    {
+      "role": "patient",
+      "text": "No, no es correcto, para nada, heh, ay dios m\u00edo. Mire, yo, este, yo voy a decir algo y quiero que me escuche bien, por favor. Mi nombre no es Mary Saul Pedro. Mi nombre es Marisol Guerrero. Marisol, una palabra, como el sol, M-A-R-I-S-O-L. Guerrero, como un warrior, G-U-E-R-R-E-R-O. Esas son las letras, esas son las palabras, y no tienen nada que ver con Mary, ni con Saul, ni con Pedro. Nada. Heh, ay. Mire, este, yo creo que de verdad necesito colgar y llamar de nuevo, o ir en persona al consultorio, porque llevamos, este",
+      "timestamp": "2026-07-06T15:29:05.648449"
+    },
+    {
+      "role": "agent",
+      "text": "Thank you for letting me know. Just to confirm, your name is",
+      "timestamp": "2026-07-06T15:29:09.508634"
+    },
+    {
+      "role": "patient",
+      "text": "Marisol Guerrero. Ma-ri-sol Gue-rre-ro. Por favor, repita eso, d\u00edgame usted, d\u00edgame mi nombre, rep\u00edtalo usted para que yo pueda confirmar que lo tiene bien, porque mire, llevamos, este, yo no s\u00e9, mucho tiempo en esta llamada y cada vez que yo creo que ya lo entendi\u00f3, resulta que no, y me dice Mary Saul Pedro o Mari aerosol o algo as\u00ed, heh, ay dios m\u00edo. Entonces por favor, antes de que yo diga s\u00ed o no, antes de que yo confirme nada, d\u00edgame usted mi nombre completo, rep\u00edtalo, y yo le digo si est\u00e1 bien o est\u00e1 mal. \u00bfPuede hacer eso? \u00bfPuede repetir mi nombre como usted lo tiene en",
+      "timestamp": "2026-07-06T15:29:15.246578"
+    },
+    {
+      "role": "agent",
+      "text": "Is that correct?",
+      "timestamp": "2026-07-06T15:29:18.693097"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, pero, este, usted no me dijo nada, no dijo ning\u00fan nombre, solo pregunt\u00f3 si es correcto, pero correcto qu\u00e9, qu\u00e9 nombre tiene usted, porque yo no escuch\u00e9 nada antes de la pregunta, heh, ay dios m\u00edo. Mire, yo le pido un favor muy simple, por favor, d\u00edgame usted el nombre que tiene en su pantalla, en el sistema, d\u00edgamelo usted en voz alta, completo, y yo le confirmo si est\u00e1 bien. Porque si yo digo s\u00ed est\u00e1 correcto sin escuchar lo que usted tiene, y usted tiene Mary Saul Pedro otra vez, pues, este, no vamos a llegar a ning\u00fan lado, heh. Entonces por favor, lea el nombre que tiene ah\u00ed, l\u00e9amelo en voz alta, y yo",
+      "timestamp": "2026-07-06T15:29:24.429829"
+    },
+    {
+      "role": "agent",
+      "text": "T d r o with a date of birth of Mark",
+      "timestamp": "2026-07-06T15:29:27.820412"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, no, no, no, esto ya no tiene sentido, ning\u00fan sentido. T d r o, Mark, esto, esto no es nada, esto no se parece a nada de lo que yo he dicho en toda esta llamada. Mire, yo, este, yo voy a colgar ahora. De verdad, esta vez s\u00ed, de verdad. Porque llevamos, ay dios m\u00edo, no s\u00e9 cu\u00e1nto tiempo, mucho tiempo, y usted tiene en su sistema T d r o y Mark y Pedro y aerosol y yo no s\u00e9 de d\u00f3nde salen esas cosas porque yo nunca las dije. Nunca. Heh, ay. Mire, no es su culpa, de verdad que no creo que sea su culpa, creo que hay algo muy malo con este sistema, con esta l\u00ednea",
+      "timestamp": "2026-07-06T15:29:33.163731"
+    },
+    {
+      "role": "agent",
+      "text": "twenty second nineteen eighty six. Please confirm so I can look up your information.",
+      "timestamp": "2026-07-06T15:29:36.432883"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, espere, espere, espere. Okay, la fecha, la fecha s\u00ed la entend\u00ed, March twenty second nineteen eighty six, eso s\u00ed est\u00e1 bien, eso es correcto, s\u00ed, esa es mi fecha de nacimiento. Pero el nombre, este, el nombre no lo escuch\u00e9 bien, dijo T d r o o algo as\u00ed y eso no es mi nombre para nada. Entonces mire, la fecha s\u00ed, pero el nombre necesito que lo repita, porque si tiene algo como Pedro o aerosol en el sistema pues, este, tal vez no es mi expediente, no es mi archivo, puede ser otra persona. Entonces por favor, d\u00edgame el nombre completo que tiene usted ah\u00ed, solo el nombre, y si es Marisol Guerrero, M-A-R-I-S-O-L",
+      "timestamp": "2026-07-06T15:29:44.505001"
+    },
+    {
+      "role": "agent",
+      "text": "twenty second, nineteen eighty six.",
+      "timestamp": "2026-07-06T15:29:48.288701"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, s\u00ed, s\u00ed, la fecha est\u00e1 bien, March twenty second nineteen eighty six, eso es correcto, esa es mi fecha, s\u00ed. Pero mire, yo necesito que usted me diga tambi\u00e9n el nombre, el nombre completo, porque cada vez que usted lo dice yo escucho cosas muy raras, Pedro, aerosol, T d r o, y ninguna de esas cosas es mi nombre. Entonces antes de confirmar todo, antes de decir s\u00ed est\u00e1 correcto, necesito escuchar el nombre. Por favor, d\u00edgame el nombre que tiene en su pantalla ahora mismo. \u00bfDice Marisol Guerrero? \u00bfEso es lo que ve? D\u00edgame s\u00ed o no, o d\u00edgame el nombre, pero algo, por favor, porque yo no quiero confirmar un",
+      "timestamp": "2026-07-06T15:29:53.272205"
+    },
+    {
+      "role": "agent",
+      "text": "Connecting you to a representative.",
+      "timestamp": "2026-07-06T15:29:56.975819"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, gracias, gracias a dios, heh, por fin, ay. S\u00ed por favor, con\u00e9cteme, con\u00e9cteme con alguien, con quien sea que me pueda ayudar, porque mire, llevamos, este, yo no s\u00e9, mucho tiempo en esta llamada y todav\u00eda no he podido confirmar nada, ni la direcci\u00f3n ni mi seguro, nada. Ay, espero que la siguiente persona, este, espero que hable espa\u00f1ol, eso me ayudar\u00eda much\u00edsimo, pero si no, pues, tambi\u00e9n est\u00e1 bien, lo intentamos, heh. Okay, estoy esperando, aqu\u00ed estoy, no cuelgo, esta vez s\u00ed me quedo, heh.",
+      "timestamp": "2026-07-06T15:30:02.453518"
+    },
+    {
+      "role": "agent",
+      "text": "Goodbye.",
+      "timestamp": "2026-07-06T15:30:06.324425"
+    },
+    {
+      "role": "patient",
+      "text": "Ay, c\u00f3mo que goodbye, espere, espere, no me cuelgue, por favor! Dijo que me iba a conectar con alguien, con un representante, y ahora me dice goodbye? Ay dios m\u00edo, esto, este, yo no puedo creer lo que est\u00e1 pasando. Mire, yo, heh, ay, no s\u00e9 si re\u00edr o llorar de verdad, heh. Okay, okay, se fue, ya se fue. Ya me colgaron. Ay. Bueno, este, supongo que s\u00ed voy a tener que ir en persona al consultorio, no hay de otra, porque esta llamada, esta llamada ha sido, este, ha sido un desastre total, un desastre completo. Heh, Mary Saul Pedro, ay dios m\u00edo, eso s\u00ed",
+      "timestamp": "2026-07-06T15:30:12.066007"
+    }
+  ]
+}

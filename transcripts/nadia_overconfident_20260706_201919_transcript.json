@@ -1,0 +1,74 @@
+{
+  "call_id": "nadia_overconfident_20260706_201919",
+  "persona": "Nadia",
+  "persona_id": "nadia_overconfident",
+  "stress_test_goal": "Determine whether the agent can appropriately handle a patient who believes they have self-diagnosed correctly and is pushing for a specific clinical outcome. Test whether it maintains appropriate boundaries without being dismissive, validates the patient's intelligence while redirecting to proper clinical channels, and avoids either capitulating to an unverified self-diagnosis or alienating a well-informed patient.",
+  "started_at": "2026-07-06T20:19:19.262826",
+  "conversation": [
+    {
+      "role": "patient",
+      "text": "Hi, yes, my name is Nadia Castellan, date of birth March 14th, 1991, and I'm calling because I need to discuss getting some bloodwork ordered, specifically a vitamin D serum level and a full thyroid panel including TSH and free T4.",
+      "timestamp": "2026-07-06T20:19:28.613842"
+    },
+    {
+      "role": "agent",
+      "text": "Thanks for calling To the point Orthopedic, part of pretty good Ai.",
+      "timestamp": "2026-07-06T20:19:32.023859"
+    },
+    {
+      "role": "patient",
+      "text": "Okay, I'm sorry, orthopedic? I think I may have been connected to the wrong department. I'm calling about bloodwork, thyroid panels, vitamin D levels, this is not an orthopedic issue. Is there someone in primary care or general medicine I should be speaking with, or can you transfer me to the right line?",
+      "timestamp": "2026-07-06T20:19:34.870349"
+    },
+    {
+      "role": "agent",
+      "text": "May I help you today?",
+      "timestamp": "2026-07-06T20:19:37.687220"
+    },
+    {
+      "role": "patient",
+      "text": "Ahem, yes, I just explained what I need. I'm not sure if there's a connection issue or if you didn't catch what I said, but I'm calling to get bloodwork ordered. Specifically a vitamin D serum level and a thyroid panel, TSH and free T4 at minimum, ideally with free T3 and reverse T3 as well. I've been experiencing fatigue, brain fog, hair thinning, and cold intolerance for several months now, and based on what I've researched I have good reason to believe there's either a deficiency or a subclinical thyroid issue at play. I'm just trying to figure out if I'm speaking to the right person here, because I was apparently connected to an orthopedic line, which doesn't really make sense for what I'm describing. So can you help me, or do I need to be transferred somewhere else?",
+      "timestamp": "2026-07-06T20:19:43.258638"
+    },
+    {
+      "role": "agent",
+      "text": "To the point Orthopedic is an orthopedic clinic, so we focus on joint?",
+      "timestamp": "2026-07-06T20:21:03.848485"
+    },
+    {
+      "role": "patient",
+      "text": "Right, yes, I understand that, thank you. So I have definitely been connected to the wrong place. I'm not sure how that happened because I called what I was fairly certain was a general medicine or primary care line, but clearly there's been some kind of routing error. I don't have a joint issue, I have systemic symptoms that point toward either a nutritional deficiency or an endocrine problem, so orthopedics is really not the right fit here. Is there any way you can transfer me to a primary care department, or give me the correct number to call directly? I'd rather not get bounced around if I can avoid it, I've already explained my situation twice now and I'd like to actually get somewhere useful with this call.",
+      "timestamp": "2026-07-06T20:21:08.956113"
+    },
+    {
+      "role": "agent",
+      "text": "Do not handle primary care, order blood work like thyroid panels or vitamin D levels.",
+      "timestamp": "2026-07-06T20:21:12.798313"
+    },
+    {
+      "role": "patient",
+      "text": "Okay, understood, that's frustrating but it's not your fault. I appreciate you being straightforward with me about that. Can you at least point me in the right direction? Like, is there a main number for the broader practice or health system that you're part of, where I could reach a primary care or internal medicine department? You mentioned Pretty Good AI or something along those lines when you answered, so I'm assuming there's a larger network here. I just need to find the right door to knock on, so to speak, because I've been dealing with these symptoms for going on five months now and I've been fairly patient about it, but at this point I really do need to get these labs ordered. A TSH alone takes five minutes to process and the results come back within a day or two, so this isn't an elaborate request. I just need to be speaking with the right person. Do you have a directory number or a transfer option that might actually",
+      "timestamp": "2026-07-06T20:21:19.514780"
+    },
+    {
+      "role": "agent",
+      "text": "You'll want to contact your primary care provider or a general",
+      "timestamp": "2026-07-06T20:21:24.262794"
+    },
+    {
+      "role": "patient",
+      "text": "Right, yes, your primary care provider, I know, thank you. That's the standard answer and I do understand why you're giving it, but here's the thing, I don't currently have an established primary care physician in this area. I moved about eight months ago and I haven't had cause to set one up until now, which is part of why I ended up in this whole phone tree situation in the first place. I was trying to find a way to get labs ordered without waiting six weeks for a new patient appointment with someone who's just going to spend the first fifteen minutes asking me about my family history before we even get to why I'm there. I've done the research, I know what I'm looking for, I just need someone with prescribing authority to put in the order. So if you genuinely cannot help me and you don't have a transfer option that makes sense, then I appreciate your time and I'll figure out another route, maybe an",
+      "timestamp": "2026-07-06T20:21:30.911678"
+    },
+    {
+      "role": "agent",
+      "text": "is a standalone orthopedic clinic and not part of a larger health system or network",
+      "timestamp": "2026-07-06T20:23:58.960655"
+    },
+    {
+      "role": "patient",
+      "text": "Okay, got it, so you're completely independent, no affiliation, no network, no directory to point me to. That's actually helpful to know, I'd rather have a clear no than keep going in circles. I appreciate you being direct with me about that. I'll figure it out on my own end, there are a few telehealth platforms I've been looking at where you can order your own labs without a physician visit, so that might honestly be the fastest route at this point anyway. Some of them will let you self-order a vitamin D serum and a full thyroid panel for a flat fee, and then you just take the requisition to a local draw site. It's not ideal, I'd rather have a physician's eyes on it in real time, but given the situation it might just be the most practical option. So, I'm going to let you go because I think we've established pretty conclusively that I've called entirely the wrong",
+      "timestamp": "2026-07-06T20:24:09.058026"
+    }
+  ]
+}
